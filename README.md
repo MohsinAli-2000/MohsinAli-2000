@@ -245,8 +245,8 @@ My portfolio: a fast public site with a private admin area for content, media an
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=MohsinAli-2000&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="Mohsin Ali's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MohsinAli-2000&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top languages" />
+  <img height="170" src="./profile/stats.svg" alt="Mohsin Ali's GitHub statistics" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <h3 align="center">🔥 Contribution Streak</h3>
