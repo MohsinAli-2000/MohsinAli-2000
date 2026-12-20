@@ -226,6 +226,7 @@ My portfolio: a fast public site with a private admin area for content, media an
 
 ## 🏅 Certifications
 
+- **IBM Full Stack Software Developer Professional Certificate** — IBM *(2026)*
 - **Google AI Professional Certificate** — Google *(2026)*
 - **Django Application Development with SQL and Databases** — IBM *(2026)*
 - **Developing AI Applications with Python and Flask** — IBM *(2026)*
